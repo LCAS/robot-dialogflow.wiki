@@ -1,5 +1,6 @@
 # Welcome to the robot-dialogflow wiki!
 
+## General setup
 This is a simple simulation for [dialogflow](https://dialogflow.com/) with robots!
 
 Steps:
@@ -10,6 +11,13 @@ Steps:
 1. Go to `https://lcas.lincoln.ac.uk/simrob/ACCESSTOKEN` where `ACCESSTOKEN` is replaced with you specific `Client access token` (e.g. https://lcas.lincoln.ac.uk/simrob/5c66d843be1f4675b80bfd65dcc9e6b4)
 1. Configure your dialogflow fulfillment URL according, (e.g. `https://lcas.lincoln.ac.uk/simrob/5c66d843be1f4675b80bfd65dcc9e6b4/webhook`)
     ![](fulfilment.png)
+
+## Map
+
+This map shows the known locations in the museum. These are the places the robot can go to (see below).
+![](map.png)
+
+## Known Fulfilment Commands
 
 The robot understands the following commands:
 
