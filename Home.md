@@ -27,3 +27,4 @@ The robot understands the following commands:
 * `goto(destination)` drives the robot to the `destination` of the known destinations in the museum
 * `website(url)` displays the `url` on the robot for visitors to see
 * `wikipedia(query)` returns the introduction on the `query` from Wikipedia
+* `whereami()` returns the current place of the robot
